@@ -59,5 +59,5 @@ fdisk -l archlinux-i686.img
 - Mount the QEMU image to extract the JuJu tar.gz file:
 ```
 mkdir /mnt/archlinux-i686
-mount -o loop,offset=OFFSET archlinux-i686.img /mkdir/archlinux-i686
+mount -o loop,offset=OFFSET archlinux-i686.img /mnt/archlinux-i686
 ```
