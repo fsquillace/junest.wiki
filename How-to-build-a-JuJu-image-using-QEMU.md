@@ -41,7 +41,11 @@ pacman -U package-query.*.xz
 ```
 - Install [JuJu](https://github.com/fsquillace/juju)
 
-## Buil JuJu image ##
+## Build JuJu image ##
+Before building the image it is better to update the OS first:
+```
+pacman -Syu
+```
 Use JUJU\_TEMPDIR if you want to place the building directory on a partition with more space (default is /tmp)
 ```
 JUJU_TEMPDIR=/tmp/ juju -b
