@@ -16,4 +16,5 @@ From the host OS you can see that the service is running:
     tcp6       0      0 :::9200                 :::*                    LISTEN      6983/java
 
 You can even enable the service so that elastic search will be automatically run when the container is boot up.
+
     [root@juju ~]# systemctl enable elasticsearch
