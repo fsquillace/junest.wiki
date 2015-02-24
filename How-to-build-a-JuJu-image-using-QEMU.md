@@ -24,7 +24,7 @@ mkfs.ext4 /dev/sda1
 - Configure the ArchLinux in order to install internet with netctl
 - JuJu image needs some packages to be already available inside ArchLinux:
 ```
-pacman -S git base-devel arch-install-scripts yajl
+pacman -S git base-devel arch-install-scripts 
 ```
 - (Optional) Install haveged in order to generate entropy. This is useful when you need to create the keyring for pacman:
 ```
