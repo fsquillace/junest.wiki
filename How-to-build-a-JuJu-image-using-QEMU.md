@@ -34,9 +34,13 @@ systemctl enable haveged
 ```
 - Install package-query from AUR
 ```
-mkdir package-query && package-query
+#as root
+pacman -S yajl
+#as user
+mkdir package-query && cd package-query
 wget https://aur.archlinux.org/packages/pa/package-query/PKGBUILD
-makepkg --asroot -fsc
+makepkg -fsc
+#as root
 pacman -U package-query.*.xz
 ```
 - Install [JuJu](https://github.com/fsquillace/juju)
