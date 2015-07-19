@@ -41,16 +41,16 @@ makepkg -fsc
 #as root
 pacman -U package-query.*.xz
 ```
-- Install [JuNest](https://github.com/fsquillace/JuNest)
+- Install [JuNest](https://github.com/fsquillace/junest)
 
 ## Build JuNest image ##
 Before building the image it is better to update the OS first:
 ```
 pacman -Syu
 ```
-Use JuNest\_TEMPDIR if you want to place the building directory on a partition with more space (default is /tmp)
+Use JUNEST\_TEMPDIR if you want to place the building directory on a partition with more space (default is /tmp)
 ```
-JuNest_TEMPDIR=/tmp/ JuNest -b
+JUNEST_TEMPDIR=/tmp/ junest -b
 ```
 
 ## Retrieve the JuNest image ##
