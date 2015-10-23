@@ -34,14 +34,14 @@ As either normal user or fakeroot, create the unit service for dropbox. If you w
     [Install]
     WantedBy=default.target
 
-
+Where `/home/myuser` is your home directory.
 
 To start the service:
     
-    JUNEST_HOME=~/.junest-dropbox junest -- systemctl --user start dropbox
+    systemctl --user start dropbox
 
 To have Dropbox automatically start when you log in, simply enable the user service:
 
-    JUNEST_HOME=~/.junest-dropbox junest -- systemctl --user enable dropbox
+    systemctl --user enable dropbox
     Created symlink from ~/.config/systemd/user/default.target.wants/dropbox.service to ~/.config/systemd/user/dropbox.service.
 
