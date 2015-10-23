@@ -24,9 +24,9 @@ As either normal user or fakeroot, create the unit service for dropbox. If you w
     Description=Dropbox
 
     [Service]
-    Environment=DISPLAY=:0 JUNEST_HOME=/home/feel/.junest-dropbox
+    Environment=DISPLAY=:0 JUNEST_HOME=/home/myuser/.junest-dropbox
     Type=simple
-    ExecStart=/home/feel/usr/projects/junest/trunk/junest/bin/junest -- /usr/bin/dropbox
+    ExecStart=/home/myuser/junest/bin/junest -- /usr/bin/dropbox
     ExecReload=/bin/kill -HUP $MAINPID
     KillMode=process
     Restart=on-failure
