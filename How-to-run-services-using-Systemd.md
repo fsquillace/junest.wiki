@@ -4,7 +4,7 @@ In this tutorial I want to show you how easy is to start a service installed ins
 - The service can be started as soon as the user will log in;
 - The [systemd/Timers](https://wiki.archlinux.org/index.php/Systemd/Timers) can be used
 
-One limitation of this approach is that the host OS **must** use systemd as process manager. All distributions that support systemd such as Debian, Fedora, ArchLinux should currently use systemd.
+One limitation of this approach is that the host OS **must** use systemd as process manager. Most distributions are now moving to systemd such as Debian, Fedora, ArchLinux.
 
 In this tutorial I am going to install dropbox as a systemd service. The systemd version used is 226.
 
