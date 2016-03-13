@@ -26,7 +26,6 @@ before_install:
   - git clone git://github.com/fsquillace/junest ~/junest
   - PATH=~/junest/bin:$PATH
   - junest -f -- pacman --noconfirm -Sy fish zsh
-  - PATH=$PATH:~/.junest/usr/bin
 
 script:
   - junest -- ./tests/tests.sh
