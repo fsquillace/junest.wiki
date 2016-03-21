@@ -1,4 +1,4 @@
-[Tomighty](http://www.tomighty.org/) is a timer for the pomodoro techinque. Unfortunately there is no official support for Linux. The good thing is that AUR contains a package for it and you can use it by installing the following packages in JuNest:
+[Tomighty](http://www.tomighty.org/) is a timer for the [pomodoro techinque](http://pomodorotechnique.com/). Unfortunately there is no official support for Linux. The good thing is that AUR contains a package for it and you can use it by installing the following packages in JuNest:
 
     junest -f -- yaourt --noconfirm -Sy base-devel ttf-dejavu tomighty
     
