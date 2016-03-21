@@ -1,0 +1,13 @@
+Tomighty is a timer for the pomodoro techinque. Unfortunately there is no official support for Linux. The good thing is that AUR contains a package for it and you can use it by installing the following packages in JuNest:
+
+    junest -f -- yaourt --noconfirm -Sy base-devel ttf-dejavu tomighty
+    
+## Tomighty in Unity ##
+There are problems on using Java AWT with Unity. I followed this [thread](http://askubuntu.com/questions/30742/how-do-i-access-and-enable-more-icons-to-be-in-the-system-tray) in order to make it working:
+
+- Go to dconf-editor
+- Go to Desktop -> Unity -> Panel
+- In systray-whitelist add the element 'all' in the list
+- Log out from Unity
+
+Enjoy the pomodoros!
