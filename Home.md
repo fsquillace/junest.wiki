@@ -3,3 +3,4 @@
 - [How to run JuNest as a container](https://github.com/fsquillace/jujube/wiki/How-to-run-JuJube-as-a-container)
 - [How to run services using Systemd](https://github.com/fsquillace/junest/wiki/How-to-run-services-using-Systemd)
 - [How to use JuNest within Travis CI](https://github.com/fsquillace/junest/wiki/How-to-use-JuNest-within-Travis-CI)
+- [How to install Tomighty in JuNest](https://github.com/fsquillace/junest/wiki/How-to-install-Tomighty-in-JuNest)
