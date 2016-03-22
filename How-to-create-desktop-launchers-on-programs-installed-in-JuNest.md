@@ -9,8 +9,8 @@ Create a file in your desktop named _tomighty.desktop_, with the following conte
     Version=0.7.1
     Name=Tomighty
     Comment=A free desktop timer for the Pomodoro Technique
-    Exec=~/junest/bin/junest -- tomighty
-    Icon=~/.junest/usr/share/pixmaps/tomighty.png
+    Exec=/home/feel/junest/bin/junest -- tomighty
+    Icon=/home/feel/.junest/usr/share/pixmaps/tomighty.png
     Terminal=false
     Type=Application
     Categories=Utility;Application;
