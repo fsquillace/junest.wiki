@@ -7,7 +7,9 @@ Just run it via:
 
     junest -- tomighty
 
-## Tomighty in Unity ##
+If you want to have a nice desktop icon for tomighty, take a look at [this tutorial](https://github.com/fsquillace/junest/wiki/How-to-create-desktop-launchers-on-programs-installed-in-JuNest).
+
+### Tomighty in Unity ###
 There are problems on using Java AWT with Unity. I followed this [thread](http://askubuntu.com/questions/30742/how-do-i-access-and-enable-more-icons-to-be-in-the-system-tray) in order to make it working:
 
 - Go to dconf-editor
