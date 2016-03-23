@@ -1,6 +1,6 @@
 [Tomighty](http://www.tomighty.org/) is a timer for the [pomodoro techinque](http://pomodorotechnique.com/). Unfortunately there is no official support for Linux. The good thing is that AUR contains a package for it and you can use it by installing the following packages in JuNest:
 
-    junest -f -- pacman --noconfirm -Sy base-devel ttf-dejavu
+    junest -f -- pacman --noconfirm -Sy base-devel ttf-dejavu gtk2
     junest -f -- yaourt --noconfirm -Sy tomighty
     
 ## Tomighty in Unity ##
