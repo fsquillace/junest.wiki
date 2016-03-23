@@ -3,6 +3,10 @@
     junest -f -- pacman --noconfirm -Sy base-devel ttf-dejavu libxtst libcanberra gtk2
     junest -f -- yaourt --noconfirm -Sy tomighty
     
+Just run it via:
+
+    junest -- tomighty
+
 ## Tomighty in Unity ##
 There are problems on using Java AWT with Unity. I followed this [thread](http://askubuntu.com/questions/30742/how-do-i-access-and-enable-more-icons-to-be-in-the-system-tray) in order to make it working:
 
