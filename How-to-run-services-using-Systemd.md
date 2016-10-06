@@ -14,7 +14,7 @@ Access as fakeroot and install the needed packages:
 
     JUNEST_HOME=~/.junest-dropbox junest -f
     pacman -Sy nano base-devel systemd mesa-libgl gtk2
-    yaourt -S dropbox
+    yogurt -S dropbox
 
 As either normal user or fakeroot, create the unit service for dropbox. If you want Dropbox to appear in your system tray, you will need to edit the service unit so that it knows which X display the system tray is in: 
 
