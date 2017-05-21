@@ -3,6 +3,6 @@ The following script will install [Jupyter](http://jupyter.org/) and all its use
 ```bash
 export JUNEST_HOME=~/.junest-jupyter
 junest -f pacman --noconfirm -Sy python-pip
-curl -s https://git.io/vHTfc | junest -f
-junest -f jupyter notebook --no-browser
+curl -sL https://git.io/vHTfc | junest -f
+junest jupyter notebook --no-browser
 ```
