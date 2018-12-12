@@ -1,4 +1,4 @@
-Drop this in your shell's config:
+Drop this in your shell's config:  
 For ZSH:
 ```shell
 function command_not_found_handler(){
@@ -6,7 +6,7 @@ function command_not_found_handler(){
 }
 ```
 For BASH:
-```
+```shell
 function command_not_found_handle(){
     junest -f -- $@ || echo "Command not found:" + $1
 }
