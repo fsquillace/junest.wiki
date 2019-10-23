@@ -12,6 +12,12 @@ Does NOT work
 
     Linux localhost.localdomain 3.10.0-957.12.2.el7.x86_64 #1 SMP Tue May 14 21:24:32 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
 
+### Debian 10 Buster
+
+The user namespace is disabled. Root privileges are required to enable it.
+
+    Linux buster 4.19.0-5-amd64 #1 SMP Debian 4.19.37-5 (2019-06-19) x86_64 GNU/Linux
+
 ### Debian 8 Jessie
 
 The user namespace is disabled. Root privileges are required to enable it.
