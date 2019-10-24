@@ -1,4 +1,12 @@
+### Alpine 38
 
+Works great!
+
+### Linux Mint 19 Tar
+
+Works great!
+
+    Linux vagrant 4.15.0-20-generic #21-Ubuntu SMP Tue Apr 24 06:16:15 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
 
 ### Archlinux
 
