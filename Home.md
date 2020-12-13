@@ -7,3 +7,4 @@
 - [Create desktop launchers on programs installed in JuNest](https://github.com/fsquillace/junest/wiki/How-to-create-desktop-launchers-on-programs-installed-in-JuNest)
 - [Create a Jupyter notebook in JuNest](https://github.com/fsquillace/junest/wiki/Create-a-Jupyter-notebook-in-JuNest)
 - [Linux distros with user namespace enabled by default](https://github.com/fsquillace/junest/wiki/Linux-distros-with-user-namespace-enabled-by-default)
+- [Automatic fallback to Junest for not found commands in the native Linux system](https://github.com/fsquillace/junest/wiki/Automatic-fallback-to-Junest-for-not-found-commands-in-the-native-Linux-system)
