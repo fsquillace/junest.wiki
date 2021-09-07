@@ -8,3 +8,4 @@
 - [Create a Jupyter notebook in JuNest](https://github.com/fsquillace/junest/wiki/Create-a-Jupyter-notebook-in-JuNest)
 - [Linux distros with user namespace enabled by default](https://github.com/fsquillace/junest/wiki/Linux-distros-with-user-namespace-enabled-by-default)
 - [Automatic fallback to Junest for not found commands in the native Linux system](https://github.com/fsquillace/junest/wiki/Automatic-fallback-to-Junest-for-not-found-commands-in-the-native-Linux-system)
+- [Pass audio through to Pulseaudio in host OS](https://github.com/fsquillace/junest/wiki/Pass-audio-through-to-Pulseaudio-in-host-OS)
